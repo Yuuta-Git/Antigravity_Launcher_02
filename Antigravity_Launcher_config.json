@@ -1,0 +1,317 @@
+[
+  {
+    "name": "\u6210\u529F\u3059\u308B\u7DF4\u7FD2\u306E\u6CD5\u5247",
+    "path": "G:\\\u8A08\u753B\\dab\uFF09\u77E5\u7684\u751F\u7523\u306E\u6280\u8853\uFF08dc\uFF09\u6210\u529F\u3059\u308B\u7DF4\u7FD2\u306E\u6CD5\u5247.xmind",
+    "type": "file",
+    "enabled": false,
+    "x": 382,
+    "y": 118,
+    "bg": "#ffffff"
+  },
+  {
+    "name": "\uFF8D\uFF9E\uFF6F\uFF84\uFF9E\uFF92\uFF72\uFF78\u306E\u8A18\u9332",
+    "path": "G:\\\u8A08\u753B\\bnn\uFF09\u5065\u5EB7\uFF08xs\uFF09\uFF8D\uFF9E\uFF6F\uFF84\uFF9E\uFF92\uFF72\uFF78\u306E\u8A18\u9332.xlsx",
+    "type": "file",
+    "enabled": true,
+    "x": 382,
+    "y": 18,
+    "bg": "#ffffff"
+  },
+  {
+    "name": "Spyder",
+    "path": "C:\\Users\\uta20\\OneDrive\\Desktop\\RunSpyder.bat",
+    "type": "file",
+    "enabled": false,
+    "x": 1269,
+    "y": 18,
+    "bg": "#f19ca7"
+  },
+  {
+    "name": "\u51FA\u7D0D\u7C3F",
+    "path": "G:\\\u8A08\u753B\\adc\uFF09\u51FA\u7D0D\uFF08ac\uFF09\u8A18\u9332.xlsx",
+    "type": "file",
+    "enabled": false,
+    "x": 382,
+    "y": 218,
+    "bg": "#dccb18"
+  },
+  {
+    "name": "\uFF80\uFF6F\uFF81\uFF80\uFF72\uFF8B\uFF9F\uFF9D\uFF78\uFF9E",
+    "path": "G:/\u8A08\u753B/bcc\uFF09\u554F\u984C/acc\uFF09\uFF80\uFF6F\uFF81\uFF80\uFF72\uFF8B\uFF9F\uFF9D\uFF78\uFF9E.xlsx",
+    "type": "file",
+    "enabled": false,
+    "x": 591,
+    "y": 18,
+    "bg": "#ccc9f5"
+  },
+  {
+    "name": "\uFF80\uFF6F\uFF81\uFF80\uFF72\uFF8B\uFF9F\uFF9D\uFF78\uFF9E_\u8A18\u9332",
+    "path": "G:\\\u8A08\u753B\\bcc\uFF09\u554F\u984C\\ace\uFF09\uFF80\uFF6F\uFF81\uFF80\uFF72\uFF8B\uFF9F\uFF9D\uFF78\uFF9E\uFF08zc\uFF09\u8A18\u9332.xlsx",
+    "type": "file",
+    "enabled": false,
+    "x": 591,
+    "y": 68,
+    "bg": "#ccc9f5"
+  },
+  {
+    "name": "\u5B9F\u9A13\u30D5\u30A9\u30EB\u30C0",
+    "path": "C:\\Users\\uta20\\OneDrive\\Desktop\\\u5B9F\u9A13",
+    "type": "file",
+    "enabled": false,
+    "x": 24,
+    "y": 118,
+    "bg": "#fff3b8"
+  },
+  {
+    "name": "Microsoft Edge",
+    "path": "start msedge",
+    "type": "command",
+    "enabled": true,
+    "x": 193,
+    "y": 18,
+    "bg": "#a8eaff"
+  },
+  {
+    "name": "Google Chrome",
+    "path": "start chrome",
+    "type": "command",
+    "enabled": true,
+    "x": 193,
+    "y": 68,
+    "bg": "#a8eaff"
+  },
+  {
+    "name": "Outlook",
+    "path": "C:\\Program Files\\Microsoft Office\\root\\Office16\\OUTLOOK.EXE",
+    "type": "file",
+    "enabled": true,
+    "x": 193,
+    "y": 118,
+    "bg": "#a8eaff"
+  },
+  {
+    "name": "\u8A08\u753B",
+    "path": "G:\\\u8A08\u753B",
+    "type": "file",
+    "enabled": true,
+    "x": 24,
+    "y": 18,
+    "bg": "#fff3b8"
+  },
+  {
+    "name": "\u7C73\u5CA1_\u30E1\u30FC\u30EB\u30A2\u30AB\u30A6\u30F3\u30C8\u901A\u77E5\u7528",
+    "path": "G:/\u8A08\u753B/aac\uFF09\u7C73\u5CA1/ech\uFF09\u30E1\u30FC\u30EB\u30A2\u30AB\u30A6\u30F3\u30C8\u901A\u77E5\u7528_\u67FF\u5D0E\u88D5\u592A.txt",
+    "type": "file",
+    "enabled": false,
+    "x": 1521,
+    "y": 118,
+    "bg": "#ffffff"
+  },
+  {
+    "name": "\u7C73\u5CA1_\u5728\u5B85\u7BA1\u7406\u30B7\u30B9\u30C6\u30E0\u30A2\u30AB\u30A6\u30F3\u30C8\u901A\u77E5\u7528",
+    "path": "G:/\u8A08\u753B/aac\uFF09\u7C73\u5CA1/ecn\uFF09\u5728\u5B85\u7BA1\u7406\u30B7\u30B9\u30C6\u30E0\u30A2\u30AB\u30A6\u30F3\u30C8\u901A\u77E5\u7528_\u67FF\uFA11\u88D5\u592A.txt",
+    "type": "file",
+    "enabled": false,
+    "x": 1521,
+    "y": 168,
+    "bg": "#ffffff"
+  },
+  {
+    "name": "\u7C73\u5CA1_NotePM",
+    "path": "G:/\u8A08\u753B/aac\uFF09\u7C73\u5CA1/ecp\uFF09Note.docx",
+    "type": "file",
+    "enabled": false,
+    "x": 1521,
+    "y": 218,
+    "bg": "#ffffff"
+  },
+  {
+    "name": "\u7C73\u5CA1_Google\u30E1\u30FC\u30EB",
+    "path": "G:/\u8A08\u753B/aac\uFF09\u7C73\u5CA1/ecr\uFF09Google\u30E1\u30FC\u30EB.docx",
+    "type": "file",
+    "enabled": false,
+    "x": 1521,
+    "y": 268,
+    "bg": "#ffffff"
+  },
+  {
+    "name": "\u7C73\u5CA1_Slack_URL",
+    "path": "G:/\u8A08\u753B/aac\uFF09\u7C73\u5CA1/ect\uFF09Slack_URL.txt",
+    "type": "file",
+    "enabled": false,
+    "x": 1521,
+    "y": 318,
+    "bg": "#ffffff"
+  },
+  {
+    "name": "\u7C73\u5CA1_TeamViewer",
+    "path": "G:/\u8A08\u753B/aac\uFF09\u7C73\u5CA1/ecv\uFF09TeamViewer.txt",
+    "type": "file",
+    "enabled": false,
+    "x": 1521,
+    "y": 368,
+    "bg": "#ffffff"
+  },
+  {
+    "name": "\u6B21\u306E\u4E00\u66F8_xmind",
+    "path": "G:/\u8A08\u753B/acc\uFF09\u66F8\u7C4D\uFF08xk\uFF09\u6B21\u306E\u4E00\u66F8.xmind",
+    "type": "file",
+    "enabled": false,
+    "x": 871,
+    "y": 368,
+    "bg": "#ffffff"
+  },
+  {
+    "name": "VS_\u4FDD\u7BA1\u5834\u6240",
+    "path": "C:\\Users\\uta20\\source\\repos\\MyStartupLauncher\\MyStartupLauncher\\bin\\Debug\\net8.0-windows",
+    "type": "file",
+    "enabled": false,
+    "x": 24,
+    "y": 168,
+    "bg": "#fff3b8"
+  },
+  {
+    "name": "\u7C73\u5CA1",
+    "path": "G:\\\u8A08\u753B\\aac\uFF09\u7C73\u5CA1",
+    "type": "file",
+    "enabled": false,
+    "x": 1521,
+    "y": 18,
+    "bg": "#fff3b8"
+  },
+  {
+    "name": "zcc\uFF09\u8272\uFF08cc\uFF09\u4E00\u822C.xlsx",
+    "path": "G:/\u8A08\u753B/zyo\uFF09\uFF71\uFF8C\uFF68\uFF98\uFF74\uFF72\uFF84\uFF08cc\uFF09\u6D77\u5916FX\u76EE\u9332/zcc\uFF09\u8272\uFF08cc\uFF09\u4E00\u822C.xlsx",
+    "type": "file",
+    "enabled": false,
+    "x": 871,
+    "y": 600,
+    "bg": "#ffffff"
+  },
+  {
+    "name": "\u91D1\u661F\u5802_\uFF8F\uFF86\uFF6D\uFF71\uFF99",
+    "path": "G:/\u8A08\u753B/aac\uFF09\u7C73\u5CA1/hcc\uFF09\u91D1\u661F\u5802/\u91D1\u661F\u5802_\uFF8F\uFF86\uFF6D\uFF71\uFF99.docx",
+    "type": "file",
+    "enabled": false,
+    "x": 1521,
+    "y": 511,
+    "bg": "#c6f4e7"
+  },
+  {
+    "name": "\u300E\u300F\u3092\u7DD1\u8272",
+    "path": "G:/\u8A08\u753B/yee\uFF09\uFF8A\uFF9F\uFF7F\uFF7A\uFF9D\uFF08ab\uFF09\uFF7F\uFF8C\uFF84\uFF73\uFF6A\uFF71\uFF08ac\uFF09\u5168\u822C/ncc\uFF09word/\uFF8C\uFF9F\uFF9B\uFF78\uFF9E\uFF97\uFF90\uFF9D\uFF78\uFF9E/\u300E\u300F\u3092\u7DD1\u8272.txt",
+    "type": "file",
+    "enabled": false,
+    "x": 1269,
+    "y": 68,
+    "bg": "#ffffff"
+  },
+  {
+    "name": "\u904B\u52D5\u4F1A\u5C4B_\uFF8F\uFF86\uFF6D\uFF71\uFF99.docx",
+    "path": "G:/\u8A08\u753B/aac\uFF09\u7C73\u5CA1/ecc\uFF09\u904B\u52D5\u4F1A\u5C4B/\uFF8F\uFF86\uFF6D\uFF71\uFF99_\u904B\u52D5\u4F1A\u5C4B.docx",
+    "type": "file",
+    "enabled": false,
+    "x": 1521,
+    "y": 461,
+    "bg": "#c6f4e7"
+  },
+  {
+    "name": "\u96DB\u5F62",
+    "path": "G:\\\u8A08\u753B\\occ\uFF09\u3010\u77E5\u7684\u751F\u7523\u306E\u6280\u8853\u3011\\\u96DB\u5F62",
+    "type": "file",
+    "enabled": false,
+    "x": 24,
+    "y": 368,
+    "bg": "#fff3b8"
+  },
+  {
+    "name": "\uFF83\uFF9E\uFF7D\uFF78\uFF84\uFF6F\uFF8C\uFF9F\uFF71\uFF8C\uFF9F\uFF98",
+    "path": "G:\\\u8A08\u753B\\cec\uFF09Python\uFF08qe\uFF09\uFF83\uFF9E\uFF7D\uFF78\uFF84\uFF6F\uFF8C\uFF9F\uFF71\uFF8C\uFF9F\uFF98",
+    "type": "file",
+    "enabled": false,
+    "x": 24,
+    "y": 268,
+    "bg": "#fff3b8"
+  },
+  {
+    "name": "\uFF8C\uFF9F\uFF9B\uFF9D\uFF8C\uFF9F\uFF84_\u5168\u822C.xlsx",
+    "path": "G:\\\u8A08\u753B\\cbg\uFF09\uFF8C\uFF9F\uFF9B\uFF9D\uFF8C\uFF9F\uFF84\uFF74\uFF9D\uFF7C\uFF9E\uFF86\uFF71\uFF98\uFF9D\uFF78\uFF9E/\uFF8C\uFF9F\uFF9B\uFF9D\uFF8C\uFF9F\uFF84_\u5168\u822C.xlsx",
+    "type": "file",
+    "enabled": false,
+    "x": 871,
+    "y": 99,
+    "bg": "#ffffff"
+  },
+  {
+    "name": "\u91D1\u661F\u5802_\uFF8C\uFF9F\uFF9B\uFF78\uFF9E\uFF97\uFF90\uFF9D\uFF78\uFF9E\u4E00\u89A7",
+    "path": "G:/\u8A08\u753B/aac\uFF09\u7C73\u5CA1/\uFF8C\uFF9F\uFF9B\uFF78\uFF9E\uFF97\uFF90\uFF9D\uFF78\uFF9E/\u4ED5\u4E8B\u3067\u4F7F\u3046\uFF8C\uFF9F\uFF9B\uFF78\uFF9E\uFF97\uFF91.docx",
+    "type": "file",
+    "enabled": false,
+    "x": 1521,
+    "y": 615,
+    "bg": "#ffffff"
+  },
+  {
+    "name": "01_\u672B\u5C3E_K\u306EPDF\u30D5\u30A1\u30A4\u30EB\u3092\u524D\u306B\u6301\u3063\u3066\u304F\u308B_Py",
+    "path": "G:/\u8A08\u753B/aac\uFF09\u7C73\u5CA1/hcc\uFF09\u91D1\u661F\u5802/vcc\uFF09\u30D7\u30ED\u30B0\u30E9\u30E0/01_\u672B\u5C3E_K\u306EPDF\u30D5\u30A1\u30A4\u30EB\u3092\u524D\u306B\u6301\u3063\u3066\u304F\u308B_Py.txt",
+    "type": "file",
+    "enabled": false,
+    "x": 1521,
+    "y": 728,
+    "bg": "#ffe4e1"
+  },
+  {
+    "name": "04_\u30D5\u30A1\u30A4\u30EB\u540D\u306B\u203B\u3092\u542B\u3080\u30D5\u30A1\u30A4\u30EB\u3092\u524D\u306B\u6301\u3063\u3066\u304F\u308B_Py",
+    "path": "G:/\u8A08\u753B/aac\uFF09\u7C73\u5CA1/hcc\uFF09\u91D1\u661F\u5802/vcc\uFF09\u30D7\u30ED\u30B0\u30E9\u30E0/04_\u30D5\u30A1\u30A4\u30EB\u540D\u306B\u203B\u3092\u542B\u3080\u30D5\u30A1\u30A4\u30EB\u3092\u524D\u306B\u6301\u3063\u3066\u304F\u308B_Py.txt",
+    "type": "file",
+    "enabled": false,
+    "x": 1521,
+    "y": 778,
+    "bg": "#ffe4e1"
+  },
+  {
+    "name": "05_\u30D5\u30A1\u30A4\u30EB\u540D\u304B\u3089\u300C_\u6570\u5B57\u5186\u300D\u306E\u6570\u5B57\u3060\u3051\u3092\u62BD\u51FA\u3057\u3066\u5408\u8A08\u3059\u308B\u30D7\u30ED\u30B0\u30E9\u30E0_Py",
+    "path": "G:/\u8A08\u753B/aac\uFF09\u7C73\u5CA1/hcc\uFF09\u91D1\u661F\u5802/vcc\uFF09\u30D7\u30ED\u30B0\u30E9\u30E0/05_\u30D5\u30A1\u30A4\u30EB\u540D\u304B\u3089\u300C_\u6570\u5B57\u5186\u300D\u306E\u6570\u5B57\u3060\u3051\u3092\u62BD\u51FA\u3057\u3066\u5408\u8A08\u3059\u308B\u30D7\u30ED\u30B0\u30E9\u30E0_Py.txt",
+    "type": "file",
+    "enabled": false,
+    "x": 1521,
+    "y": 828,
+    "bg": "#ffe4e1"
+  },
+  {
+    "name": "07_\uFF7D\uFF88\uFF70\uFF78\uFF79\uFF70\uFF7D_Excel\u8868\u793A_Py",
+    "path": "G:/\u8A08\u753B/aac\uFF09\u7C73\u5CA1/hcc\uFF09\u91D1\u661F\u5802/vcc\uFF09\u30D7\u30ED\u30B0\u30E9\u30E0/07_\uFF7D\uFF88\uFF70\uFF78\uFF79\uFF70\uFF7D_Excel\u8868\u793A_Py.txt",
+    "type": "file",
+    "enabled": false,
+    "x": 1521,
+    "y": 878,
+    "bg": "#ffe4e1"
+  },
+  {
+    "name": "\uFF8C\uFF9F\uFF9B\uFF9D\uFF8C\uFF9F\uFF84_\uFF71\uFF8C\uFF9F\uFF98\u958B\u767A.xlsx",
+    "path": "G:\\\u8A08\u753B\\cbg\uFF09\uFF8C\uFF9F\uFF9B\uFF9D\uFF8C\uFF9F\uFF84\uFF74\uFF9D\uFF7C\uFF9E\uFF86\uFF71\uFF98\uFF9D\uFF78\uFF9E/\uFF8C\uFF9F\uFF9B\uFF9D\uFF8C\uFF9F\uFF84_\uFF71\uFF8C\uFF9F\uFF98\u958B\u767A.xlsx",
+    "type": "file",
+    "enabled": false,
+    "x": 871,
+    "y": 188,
+    "bg": "#ffffff"
+  },
+  {
+    "name": "\uFF8C\uFF9F\uFF9B\uFF9D\uFF8C\uFF9F\uFF84_\uFF74\uFF9D\uFF7C\uFF9E\uFF86\uFF71\uFF98\uFF9D\uFF78\uFF9E.xlsx",
+    "path": "G:\\\u8A08\u753B\\cbg\uFF09\uFF8C\uFF9F\uFF9B\uFF9D\uFF8C\uFF9F\uFF84\uFF74\uFF9D\uFF7C\uFF9E\uFF86\uFF71\uFF98\uFF9D\uFF78\uFF9E/\uFF8C\uFF9F\uFF9B\uFF9D\uFF8C\uFF9F\uFF84_\uFF74\uFF9D\uFF7C\uFF9E\uFF86\uFF71\uFF98\uFF9D\uFF78\uFF9E.xlsx",
+    "type": "file",
+    "enabled": false,
+    "x": 871,
+    "y": 18,
+    "bg": "#ffffff"
+  },
+  {
+    "name": "\u6B21\u306E\u4E00\u66F8_\u6570\u5B66",
+    "path": "G:/\u8A08\u753B/abu\uFF09\u8A08\u753B\uFF08gc\uFF09\u6570\u5B66\uFF08cb\uFF09\u5168\u822C.xmind",
+    "type": "file",
+    "enabled": false,
+    "x": 871,
+    "y": 418,
+    "bg": "#ffffff"
+  }
+]
